@@ -8,7 +8,7 @@ require (
 	github.com/k0kubun/pp/v3 v3.5.4
 	github.com/koron-go/subcmd v0.0.4
 	github.com/mattn/go-sqlite3 v1.14.53
-	modernc.org/sqlite v1.63.0
+	modernc.org/sqlite v1.64.0
 	xorm.io/xorm v1.4.3
 )
 
